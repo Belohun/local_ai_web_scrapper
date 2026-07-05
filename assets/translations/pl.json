@@ -1,0 +1,201 @@
+{
+  "app": {
+    "title": "StanHandel Lead Finder",
+    "name": "StanHandel"
+  },
+  "nav": {
+    "sites": "Witryny",
+    "leads": "Leady",
+    "outreach": "Kontakty",
+    "settings": "Ustawienia"
+  },
+  "sites": {
+    "pageTitle": "StanHandel · Cele prospectingu",
+    "empty": {
+      "title": "Brak witryn",
+      "message": "Dodaj witrynę do prospectingu — prospekta, konkurenta lub katalog branżowy. Agent przeszuka ją pod kątem leadów sprzedaży metali.",
+      "action": "Dodaj pierwszą witrynę"
+    },
+    "status": {
+      "notRun": "Jeszcze nie przeszukano",
+      "completed": "{count} lead(ów) znalezionych",
+      "needsAction": "Wymaga uwagi",
+      "error": "Ostatnie uruchomienie nie powiodło się"
+    },
+    "actions": {
+      "delete": "Usuń",
+      "cancel": "Anuluj"
+    },
+    "addDialog": {
+      "title": "Dodaj witrynę do prospectingu",
+      "urlPlaceholder": "Adres URL — np. stanhandel.pl",
+      "urlError": "Proszę podać adres URL witryny",
+      "labelPlaceholder": "Etykieta (opcjonalnie)",
+      "add": "Dodaj",
+      "cancel": "Anuluj"
+    }
+  },
+  "leads": {
+    "empty": {
+      "title": "Brak leadów",
+      "message": "Uruchom wyszukiwanie na jednej ze swoich witryn, a znalezione leady pojawią się tutaj."
+    },
+    "filter": {
+      "placeholder": "Filtruj według firmy, produktu lub branży…"
+    },
+    "count": "{shown} z {total} lead(ów)",
+    "noMatches": {
+      "title": "Brak wyników",
+      "message": "Żaden lead nie pasuje do aktualnego filtra."
+    }
+  },
+  "outreach": {
+    "pageTitle": "Kontakty",
+    "tabs": {
+      "contacts": "Kontakty",
+      "drafts": "Wersje robocze"
+    },
+    "stats": {
+      "drafts": "Szkice",
+      "sent": "Wysłane",
+      "replies": "Odpowiedzi"
+    },
+    "contacts": {
+      "empty": {
+        "title": "Brak kontaktowalnych leadów",
+        "message": "Uruchom witrynę, a po znalezieniu leadów z adresem e-mail pojawią się tutaj gotowe do e-mailowania."
+      }
+    },
+    "drafts": {
+      "empty": {
+        "title": "Brak wersji roboczych",
+        "message": "Wybierz kontakt i wygeneruj e-mail — pojawi się tutaj do sprawdzenia i wysłania."
+      },
+      "noSubject": "(brak tematu)"
+    }
+  },
+  "settings": {
+    "pageTitle": "Ustawienia",
+    "tabs": {
+      "industries": "Branże",
+      "seeds": "Frazy",
+      "sender": "Nadawca"
+    },
+    "restoreDefaults": {
+      "title": "Przywrócić domyślne?",
+      "message": "Spowoduje to zastąpienie Twoich branż i fraz wyszukiwania wbudowanymi wartościami domyślnymi StanHandel.",
+      "cancel": "Anuluj",
+      "restore": "Przywróć"
+    },
+    "industries": {
+      "empty": {
+        "title": "Brak branż",
+        "message": "Dodaj branżę kupującego i słowa wyzwalające, które ją identyfikują na stronie."
+      },
+      "addLabel": "Dodaj branżę",
+      "addDialog": {
+        "titleAdd": "Dodaj branżę",
+        "titleEdit": "Edytuj branżę",
+        "labelPlaceholder": "Etykieta — np. Budownictwo / Konstrukcje",
+        "triggersPlaceholder": "Słowa wyzwalające (oddzielone przecinkami)",
+        "triggersHint": "Rdzenie słów dopasowywane na stronie (z ignorowaniem diakrytyki).",
+        "errorLabel": "Wpisz etykietę",
+        "errorTrigger": "Wpisz przynajmniej jedno słowo wyzwalające",
+        "cancel": "Anuluj",
+        "save": "Zapisz"
+      }
+    },
+    "seeds": {
+      "empty": {
+        "title": "Brak fraz wyszukiwania",
+        "message": "Dodaj słowa kluczowe, które agent powinien wpisać w pole wyszukiwania witryny podczas prospectingu."
+      },
+      "addLabel": "Dodaj frazę",
+      "addDialog": {
+        "title": "Dodaj frazę wyszukiwania",
+        "placeholder": "Słowo(a) kluczowe — np. blacha ocynkowana",
+        "cancel": "Anuluj",
+        "add": "Dodaj"
+      }
+    },
+    "sender": {
+      "companyName": "Nazwa firmy",
+      "companyPlaceholder": "np. StanHandel",
+      "yourName": "Twoje imię i nazwisko",
+      "yourNamePlaceholder": "Podpisany jako (opcjonalnie)",
+      "whatYouOffer": "Co oferujesz",
+      "whatYouOfferPlaceholder": "Jedno lub dwa zdania opisujące Twoje produkty",
+      "replyToEmail": "E-mail do odpowiedzi",
+      "replyToEmailPlaceholder": "sprzedaz@example.pl",
+      "website": "Strona internetowa",
+      "websitePlaceholder": "https://example.pl",
+      "signature": "Podpis",
+      "signaturePlaceholder": "Zastępuje automatyczny podpis",
+      "tone": "Ton",
+      "language": "Język",
+      "cloudAi": {
+        "title": "Użyj cloud AI (Gemini)",
+        "subtitleAvailable": "Lepsza jakość treści przez Firebase AI. Wyłączone = szablony lokalne (bezpłatne, prywatne, offline).",
+        "subtitleUnavailable": "Firebase nie skonfigurowany — używane są szablony lokalne."
+      },
+      "saveButton": "Zapisz profil nadawcy",
+      "savedToast": "Profil nadawcy zapisany"
+    }
+  },
+  "draftEditor": {
+    "pageTitle": "E-mail kontaktowy",
+    "notFound": {
+      "title": "Wersja robocza nie znaleziona",
+      "message": "Ta wersja robocza mogła zostać usunięta."
+    },
+    "noEmailAddress": "Brak adresu e-mail",
+    "subject": "Temat",
+    "subjectPlaceholder": "Temat e-maila",
+    "body": "Treść",
+    "bodyPlaceholder": "Treść e-maila",
+    "regenerate": "Regeneruj",
+    "working": "Pracuję…",
+    "save": "Zapisz",
+    "send": "Wyślij przez klienta poczty",
+    "markReplied": "Oznacz jako odpowiedziane",
+    "toasts": {
+      "saved": "Wersja robocza zapisana",
+      "leadGone": "Oryginalny lead już nie istnieje",
+      "regenerated": "Zregenerowano przez {provider}",
+      "noEmail": "Ten lead nie ma adresu e-mail",
+      "mailOpened": "Otwarto klienta poczty",
+      "noMailApp": "Brak dostępnego klienta poczty",
+      "markedReplied": "Oznaczono jako odpowiedziane"
+    }
+  },
+  "siteRun": {
+    "summary": "{leads} lead(ów) z {pages} strony(stron)",
+    "agentNavigation": "Nawigacja agenta ({steps} kroków)",
+    "agentStopped": {
+      "title": "Agent zatrzymał się",
+      "tryAgain": "Spróbuj ponownie"
+    },
+    "noLeads": {
+      "title": "Nie znaleziono leadów",
+      "message": "Agent przeszukał witrynę, ale nie udało się zebrać informacji o leadach. Spróbuj innej witryny lub więcej stron."
+    }
+  },
+  "shared": {
+    "leadCard": {
+      "whatTheyOffer": "Co oferują / chcą kupić",
+      "prices": "Ceny (ile)",
+      "quantities": "Ilości (ile)",
+      "industries": "Odpowiednie branże kupujących",
+      "contact": "Firma i kontakt",
+      "excerpt": "Fragment"
+    },
+    "copiedToClipboard": "Skopiowano do schowka",
+    "agent": {
+      "navigating": "Agent nawiguje…",
+      "navigation": "Nawigacja agenta",
+      "needsInput": "Agent potrzebuje Twojego wkładu"
+    },
+    "cancel": "Anuluj"
+  }
+}
+

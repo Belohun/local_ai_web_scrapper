@@ -1,0 +1,379 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:8302229231980905230",
+      "lastPropertyId": "5:7295545854590728017",
+      "name": "IndustrySetting",
+      "properties": [
+        {
+          "id": "1:5370012853490344766",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:8994107877926082257",
+          "name": "label",
+          "type": 9
+        },
+        {
+          "id": "3:6869719415164072099",
+          "name": "triggersRaw",
+          "type": 9
+        },
+        {
+          "id": "4:3915679516072794763",
+          "name": "enabled",
+          "type": 1
+        },
+        {
+          "id": "5:7295545854590728017",
+          "name": "triggers",
+          "type": 30
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "2:6511474216955301682",
+      "lastPropertyId": "15:7826518552664237125",
+      "name": "LeadEntity",
+      "properties": [
+        {
+          "id": "1:5353765850276301878",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:6673313887687720769",
+          "name": "company",
+          "type": 9
+        },
+        {
+          "id": "3:4258682510169912848",
+          "name": "what",
+          "type": 9
+        },
+        {
+          "id": "4:2732070544150034685",
+          "name": "sourceUrl",
+          "type": 9
+        },
+        {
+          "id": "5:1300476355075170792",
+          "name": "siteUrl",
+          "indexId": "1:4427412632486361537",
+          "type": 9,
+          "flags": 2048
+        },
+        {
+          "id": "6:3232893017938027785",
+          "name": "productsRaw",
+          "type": 9
+        },
+        {
+          "id": "7:4934422421582492114",
+          "name": "pricesRaw",
+          "type": 9
+        },
+        {
+          "id": "8:1849805155007403268",
+          "name": "quantitiesRaw",
+          "type": 9
+        },
+        {
+          "id": "9:3546844761742199752",
+          "name": "emailsRaw",
+          "type": 9
+        },
+        {
+          "id": "10:3187058908599871403",
+          "name": "phonesRaw",
+          "type": 9
+        },
+        {
+          "id": "11:4430769535606587865",
+          "name": "industriesRaw",
+          "type": 9
+        },
+        {
+          "id": "12:6155516245873489191",
+          "name": "score",
+          "type": 8
+        },
+        {
+          "id": "13:3431269030373934745",
+          "name": "excerpt",
+          "type": 9
+        },
+        {
+          "id": "14:6590320747700283900",
+          "name": "foundAt",
+          "type": 10
+        },
+        {
+          "id": "15:7826518552664237125",
+          "name": "dedupeKey",
+          "indexId": "2:1672205991550534433",
+          "type": 9,
+          "flags": 34848
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "3:7001387776131285985",
+      "lastPropertyId": "4:1744932240345966305",
+      "name": "SearchSeedSetting",
+      "properties": [
+        {
+          "id": "1:8932388780804265880",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:7472732556973768740",
+          "name": "value",
+          "type": 9
+        },
+        {
+          "id": "3:1957111555529661540",
+          "name": "sortOrder",
+          "type": 6
+        },
+        {
+          "id": "4:1744932240345966305",
+          "name": "enabled",
+          "type": 1
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "4:8212259183309823710",
+      "lastPropertyId": "9:5400325532312567543",
+      "name": "SiteEntity",
+      "properties": [
+        {
+          "id": "1:8088708300158765163",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:3191292443510282239",
+          "name": "url",
+          "type": 9
+        },
+        {
+          "id": "3:2465387570334482844",
+          "name": "label",
+          "type": 9
+        },
+        {
+          "id": "4:5470943127723907408",
+          "name": "statusIndex",
+          "type": 6
+        },
+        {
+          "id": "5:3849923742462413006",
+          "name": "lastRunAt",
+          "type": 10
+        },
+        {
+          "id": "6:1164093748250944010",
+          "name": "lastLeadCount",
+          "type": 6
+        },
+        {
+          "id": "7:4157472960697928324",
+          "name": "lastError",
+          "type": 9
+        },
+        {
+          "id": "8:3197712430259112056",
+          "name": "decisionQuestion",
+          "type": 9
+        },
+        {
+          "id": "9:5400325532312567543",
+          "name": "createdAt",
+          "type": 10
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "5:1997038790928246813",
+      "lastPropertyId": "10:8077782366156620730",
+      "name": "EmailDraftEntity",
+      "properties": [
+        {
+          "id": "1:1126809721005319160",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:3145783576702164207",
+          "name": "leadDedupeKey",
+          "indexId": "3:2114596696399376650",
+          "type": 9,
+          "flags": 2048
+        },
+        {
+          "id": "3:1833432613277252873",
+          "name": "company",
+          "type": 9
+        },
+        {
+          "id": "4:2368497337905884328",
+          "name": "toEmail",
+          "type": 9
+        },
+        {
+          "id": "5:3484292194308364526",
+          "name": "subject",
+          "type": 9
+        },
+        {
+          "id": "6:5356105116277566290",
+          "name": "body",
+          "type": 9
+        },
+        {
+          "id": "7:3065584696076178163",
+          "name": "statusIndex",
+          "type": 6
+        },
+        {
+          "id": "8:4313958356093531073",
+          "name": "generatedBy",
+          "type": 9
+        },
+        {
+          "id": "9:6028418336861656941",
+          "name": "createdAt",
+          "type": 10
+        },
+        {
+          "id": "10:8077782366156620730",
+          "name": "sentAt",
+          "type": 10
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "6:7445214987737816542",
+      "lastPropertyId": "5:8478796919104269811",
+      "name": "OutreachEventEntity",
+      "properties": [
+        {
+          "id": "1:1892017264707133309",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:170721010465697220",
+          "name": "draftId",
+          "indexId": "4:6532578496698454109",
+          "type": 6,
+          "flags": 8
+        },
+        {
+          "id": "3:2493249482597582013",
+          "name": "typeIndex",
+          "type": 6
+        },
+        {
+          "id": "4:2097830364856958669",
+          "name": "note",
+          "type": 9
+        },
+        {
+          "id": "5:8478796919104269811",
+          "name": "at",
+          "type": 10
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "7:5351578481108376585",
+      "lastPropertyId": "10:6415815229198309923",
+      "name": "SenderProfileEntity",
+      "properties": [
+        {
+          "id": "1:8458852602620372291",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:6754812039784945178",
+          "name": "companyName",
+          "type": 9
+        },
+        {
+          "id": "3:1588934015069033419",
+          "name": "senderName",
+          "type": 9
+        },
+        {
+          "id": "4:2827395789312771087",
+          "name": "productBlurb",
+          "type": 9
+        },
+        {
+          "id": "5:724091748987964896",
+          "name": "signature",
+          "type": 9
+        },
+        {
+          "id": "6:7586846115211259854",
+          "name": "replyToEmail",
+          "type": 9
+        },
+        {
+          "id": "7:8123245626647699239",
+          "name": "websiteUrl",
+          "type": 9
+        },
+        {
+          "id": "8:1763402543847203027",
+          "name": "toneIndex",
+          "type": 6
+        },
+        {
+          "id": "9:8113555965699388400",
+          "name": "languageIndex",
+          "type": 6
+        },
+        {
+          "id": "10:6415815229198309923",
+          "name": "useCloudAi",
+          "type": 1
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "7:5351578481108376585",
+  "lastIndexId": "4:6532578496698454109",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}
